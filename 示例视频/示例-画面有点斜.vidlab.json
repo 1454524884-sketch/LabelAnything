@@ -1,0 +1,50 @@
+{
+  "version": 3,
+  "file": "示例-画面有点斜.mp4",
+  "width": 1280,
+  "height": 720,
+  "shapes": [],
+  "tracks": [
+    {
+      "id": 1,
+      "label": "person",
+      "attributes": {},
+      "keyframes": [
+        0
+      ],
+      "boxes": [
+        {
+          "frame": 0,
+          "x": 10.0,
+          "y": 10.0,
+          "w": 90.0,
+          "h": 90.0
+        }
+      ],
+      "predicted": [],
+      "label_keyframes": {},
+      "attr_keyframes": {}
+    },
+    {
+      "id": 2,
+      "label": "person",
+      "attributes": {},
+      "keyframes": [
+        0
+      ],
+      "boxes": [
+        {
+          "frame": 0,
+          "x": 10.0,
+          "y": 10.0,
+          "w": 90.0,
+          "h": 90.0
+        }
+      ],
+      "predicted": [],
+      "label_keyframes": {},
+      "attr_keyframes": {}
+    }
+  ],
+  "labels": []
+}
