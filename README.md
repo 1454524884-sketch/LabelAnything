@@ -15,6 +15,15 @@
 到本仓库右侧 **Releases** 下载最新版本的压缩包，解压后双击 `LabelAnything.exe` 即可运行，
 无需安装 Python 或任何依赖。Windows 10 / 11 64 位。
 
+## 演示
+
+| 魔法棒选区 | 智能剪刀描边 |
+| --- | --- |
+| ![魔法棒选区](media/demo-wand.gif) | ![智能剪刀描边](media/demo-scissor.gif) |
+| 单击目标按颜色容差成框，切换多边形即得贴合轮廓的多边形 | 沿边缘走线，凹口与毛边都贴着轮廓 |
+
+看原速视频：[魔法棒选区](media/demo-wand.mp4) · [智能剪刀描边](media/demo-scissor.mp4)
+
 ## 功能
 
 - **两种入口**
